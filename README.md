@@ -241,12 +241,6 @@ To deploy your own copy:
 
 ---
 
-## 📄 License
-
-This project currently has no license file included — all rights reserved by default. Add a `LICENSE` file (e.g. MIT) if you'd like to open it up for others to use or contribute to.
-
----
-
 <div align="center">
 
 Built with 🔥 by Forge — powered by Google Gemini
